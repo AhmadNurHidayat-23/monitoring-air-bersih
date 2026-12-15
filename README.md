@@ -1,6 +1,6 @@
 # Monitoring Air Bersih
 
-Pemantauan fasilitas penyediaan air bersih. Prototipe portofolio independen, bukan aplikasi resmi pemerintah.
+Pemantauan untuk fasilitas penyediaan air bersih. Prototipe portofolio independen, bukan aplikasi resmi pemerintah.
 
 ## Fitur utama
 
